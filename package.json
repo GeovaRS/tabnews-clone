@@ -1,0 +1,29 @@
+{
+  "name": "tabnews-clone",
+  "version": "1.0.0",
+  "description": "Implementação do https://tabnews.com.br para o https://curso.dev",
+  "keywords": [
+    "TabNews-Clone"
+  ],
+  "homepage": "https://github.com/GeovaRS/tabnews-clone#readme",
+  "bugs": {
+    "url": "https://github.com/GeovaRS/tabnews-clone/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/GeovaRS/tabnews-clone.git"
+  },
+  "license": "MIT",
+  "author": "GeovaRS",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\"&& exit 1\"",
+    "dev": "next dev"
+  },
+  "dependencies": {
+    "next": "^16.5.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  }
+}

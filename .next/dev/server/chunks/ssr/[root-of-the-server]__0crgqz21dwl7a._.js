@@ -9,11 +9,11 @@ var __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$run
 ;
 function Home() {
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("h1", {
-        children: "Teste 3"
+        children: "Teste 4"
     }, void 0, false, {
         fileName: "[project]/pages/index.js",
         lineNumber: 2,
-        columnNumber: 12
+        columnNumber: 10
     }, this);
 }
 const __TURBOPACK__default__export__ = Home;

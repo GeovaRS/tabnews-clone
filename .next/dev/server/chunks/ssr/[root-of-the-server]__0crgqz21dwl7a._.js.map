@@ -2,5 +2,5 @@
   "version": 3,
   "sources": [],
   "sections": [
-    {"offset": {"line": 3, "column": 0}, "map": {"version":3,"sources":["file:///workspaces/tabnews-clone/pages/index.js"],"sourcesContent":["function Home() {\n    return <h1>Teste 3</h1>\n}\n\nexport default Home;"],"names":["Home"],"mappings":";;;;;;AAAA,SAASA;IACL,qBAAO,qKAAC;kBAAG;;;;;;AACf;uCAEeA"}}]
+    {"offset": {"line": 3, "column": 0}, "map": {"version":3,"sources":["file:///workspaces/tabnews-clone/pages/index.js"],"sourcesContent":["function Home() {\n  return <h1>Teste 4</h1>\n}\n\nexport default Home;\n"],"names":["Home"],"mappings":";;;;;;AAAA,SAASA;IACP,qBAAO,qKAAC;kBAAG;;;;;;AACb;uCAEeA"}}]
 }
